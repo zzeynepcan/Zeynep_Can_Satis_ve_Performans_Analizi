@@ -1,4 +1,4 @@
-# 📊 Zeynep Can - Satış ve Performans Analizi
+# 📊 Satış ve Performans Analizi
 
 Excel kullanarak geliştirdiğim bu proje, satış verilerini analiz etmek, performansı ölçmek ve veriyi görselleştirerek anlamlandırmak amacıyla oluşturulmuştur.
 
